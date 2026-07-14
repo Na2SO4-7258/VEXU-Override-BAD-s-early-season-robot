@@ -1,2 +1,1 @@
-# VEXU-Override-BAD-s-early-season-robot
-VEXU Override BAD's early season robot
+也是还有一些报错，不过懒得改了....
